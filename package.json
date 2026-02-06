@@ -1,0 +1,16 @@
+﻿{
+  "name": "explain-like-im-10-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web app that explains complex ideas like you're 10, powered by Gemini.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
